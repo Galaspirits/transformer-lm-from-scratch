@@ -1,0 +1,4 @@
+这是一个用于测试字符级分词器的小样本。
+The quick brown fox jumps over the lazy dog.
+Language models learn to predict the next token from context.
+如果下载 TinyShakespeare 失败，先用这个文件做冒烟测试。

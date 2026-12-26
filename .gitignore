@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+venv/
+
+# Data (download script instead)
+data/*.txt
+!data/sample.txt
+data/*.json
+data/*.bin
+data/*.pt
+data/*.pth
+
+# Model / logs / checkpoints
+checkpoints/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
